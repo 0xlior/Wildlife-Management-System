@@ -54,6 +54,15 @@ WILDCARE/
 
 This project was developed as part of an introductory C programming course to apply fundamental programming concepts through a wildlife management system.
 
+## Contributors
+
+This project was developed collaboratively by:
+
+- **Jannat Lamia** - [GitHub Profile](https://github.com/0xlior)
+- **Fathom Mobin Shanta** 
+
+
+
 ---
 
 **Project:** WILDCARE  
